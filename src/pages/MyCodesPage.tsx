@@ -714,7 +714,6 @@ export const MyCodesPage: React.FC<MyCodesPageProps> = ({
             </h3>
             <input
               type="text"
-              placeholder="Folder name (e.g. In-Store Signs)"
               value={newFolderName}
               onChange={(e) => setNewFolderName(e.target.value)}
               className="w-full px-3.5 py-2 rounded-xl border border-google-border text-xs focus:outline-none focus:border-google-blue"

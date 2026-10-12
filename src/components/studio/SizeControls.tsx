@@ -124,7 +124,6 @@ export const SizeControls: React.FC<SizeControlsProps> = ({
             <div>
               <input
                 type="text"
-                placeholder="Title (e.g. Scan for Menu)"
                 value={printLabels?.title || ''}
                 onChange={(e) =>
                   onUpdateLabels({
@@ -138,7 +137,6 @@ export const SizeControls: React.FC<SizeControlsProps> = ({
             <div>
               <input
                 type="text"
-                placeholder="Caption (e.g. Point your camera)"
                 value={printLabels?.caption || ''}
                 onChange={(e) =>
                   onUpdateLabels({

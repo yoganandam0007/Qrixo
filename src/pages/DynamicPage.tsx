@@ -396,7 +396,6 @@ export const DynamicPage: React.FC<DynamicPageProps> = ({
                 <input
                   type="text"
                   required
-                  placeholder="e.g. Summer Promo Flyers 2026"
                   value={newTitle}
                   onChange={(e) => setNewTitle(e.target.value)}
                   className="w-full px-3.5 py-2 rounded-xl border border-google-border text-sm focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface"
@@ -410,7 +409,6 @@ export const DynamicPage: React.FC<DynamicPageProps> = ({
                 <input
                   type="text"
                   required
-                  placeholder="https://myshop.com/promo"
                   value={newDestination}
                   onChange={(e) => setNewDestination(e.target.value)}
                   className="w-full px-3.5 py-2 rounded-xl border border-google-border text-sm focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface"
@@ -517,7 +515,6 @@ export const DynamicPage: React.FC<DynamicPageProps> = ({
                   required
                   value={baseUrlInput}
                   onChange={(e) => setBaseUrlInput(e.target.value)}
-                  placeholder="e.g. http://192.168.1.15:5173"
                   className="w-full px-3.5 py-2 rounded-xl border border-google-border dark:border-google-dark-border text-sm font-mono focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text"
                   autoFocus
                 />

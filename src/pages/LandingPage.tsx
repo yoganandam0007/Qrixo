@@ -113,7 +113,6 @@ export const LandingPage: React.FC<LandingPageProps> = ({
                     type="text"
                     value={demoUrl}
                     onChange={(e) => setDemoUrl(e.target.value)}
-                    placeholder="https://yourwebsite.com"
                     className="w-full pl-9 pr-3.5 py-2 rounded-xl border border-google-border text-xs focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text"
                   />
                 </div>

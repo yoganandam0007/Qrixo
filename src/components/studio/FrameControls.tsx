@@ -103,7 +103,6 @@ export const FrameControls: React.FC<FrameControlsProps> = ({
               maxLength={35}
               value={currentText}
               onChange={(e) => onChange({ frameText: e.target.value })}
-              placeholder="e.g. SCAN ME"
               className="w-full px-3.5 py-2.5 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-xs font-bold uppercase tracking-wider focus:outline-none focus:border-google-blue focus:ring-1 focus:ring-google-blue"
             />
 

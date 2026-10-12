@@ -79,7 +79,6 @@ export const SaveModal: React.FC<SaveModalProps> = ({
               type="text"
               value={title}
               onChange={(e) => setTitle(e.target.value)}
-              placeholder="e.g. Summer Festival Pass"
               className="w-full px-3.5 py-2 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-sm focus:outline-none focus:border-google-blue"
             />
           </div>
@@ -112,7 +111,6 @@ export const SaveModal: React.FC<SaveModalProps> = ({
               type="text"
               value={tagInput}
               onChange={(e) => setTagInput(e.target.value)}
-              placeholder="e.g. menu, dinner, table"
               className="w-full px-3.5 py-2 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-sm focus:outline-none focus:border-google-blue"
             />
           </div>
