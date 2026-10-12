@@ -128,15 +128,28 @@ export function App() {
     if (storageService.isCloudConnected()) {
       supabaseStorage.getCurrentUser().then((u) => {
         if (u) {
-          const plan = u.plan || storageService.getUserPlan() || 'free';
+          const localPlan = storageService.getUserPlan();
+          // Prioritize non-free plan if already activated locally, or use cloud profile plan
+          const resolvedPlan =
+            u.plan && u.plan !== 'free'
+              ? u.plan
+              : localPlan !== 'free'
+              ? localPlan
+              : u.plan || 'free';
+
           setUser({
             name: u.name,
             email: u.email,
-            plan,
+            plan: resolvedPlan,
             totalLogins: u.totalLogins,
             lastSignInAt: u.lastSignInAt,
           });
-          storageService.setUserPlan(plan);
+          storageService.setUserPlan(resolvedPlan);
+
+          // If local plan was upgraded, ensure cloud is in sync
+          if (resolvedPlan !== 'free' && u.plan === 'free') {
+            supabaseStorage.updateUserPlan(resolvedPlan).catch(() => {});
+          }
         }
       });
       storageService.syncWithCloud().catch((err) => {
@@ -229,7 +242,18 @@ export function App() {
         await supabaseStorage.updateUserPlan(newPlan);
       }
     } else {
-      setIsAuthOpen(true);
+      // User upgraded anonymously or locally - activate plan immediately under active local account
+      const localAccount = {
+        name: 'Studio Member',
+        email: 'local@qrixo.studio',
+        plan: newPlan,
+        totalLogins: 1,
+      };
+      setUser(localAccount);
+      localStorage.setItem('qrixo_user', JSON.stringify(localAccount));
+      if (supabaseStorage.isAvailable()) {
+        await supabaseStorage.updateUserPlan(newPlan).catch(() => {});
+      }
     }
   };
 

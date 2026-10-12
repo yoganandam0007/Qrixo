@@ -63,6 +63,13 @@ export const MyCodesPage: React.FC<MyCodesPageProps> = ({
 
   useEffect(() => {
     loadData();
+    const handlePlanChange = () => {
+      loadData();
+    };
+    window.addEventListener('qrixo_plan_changed', handlePlanChange);
+    return () => {
+      window.removeEventListener('qrixo_plan_changed', handlePlanChange);
+    };
   }, []);
 
   // Filter and Sort Items

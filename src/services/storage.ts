@@ -73,6 +73,9 @@ class LocalStorageService implements IQRStorageService {
         u.plan = plan;
         localStorage.setItem('qrixo_user', JSON.stringify(u));
       }
+      if (typeof window !== 'undefined') {
+        window.dispatchEvent(new CustomEvent('qrixo_plan_changed', { detail: { plan } }));
+      }
     } catch {}
   }
 

@@ -91,11 +91,6 @@ export const PricingPage: React.FC<PricingPageProps> = ({
   const handleSelectPlan = async (planId: 'free' | 'pro' | 'business') => {
     if (planId === activePlan) return;
 
-    if (!currentUser) {
-      if (onOpenAuth) onOpenAuth();
-      return;
-    }
-
     if (planId === 'pro' || planId === 'business') {
       setPaymentPlan(planId);
       return;
@@ -140,7 +135,16 @@ export const PricingPage: React.FC<PricingPageProps> = ({
             </span>
           ) : (
             <span>
-              Not logged in &bull; Using <span className="font-semibold text-google-text dark:text-google-dark-text">Starter Free Plan</span> (10 codes)
+              Not logged in &bull; Using <span className="font-semibold text-google-text dark:text-google-dark-text">Starter Free Plan</span> (10 codes){' '}
+              {onOpenAuth && (
+                <button
+                  type="button"
+                  onClick={onOpenAuth}
+                  className="ml-1 text-google-blue font-semibold hover:underline"
+                >
+                  (Sign In)
+                </button>
+              )}
             </span>
           )}
         </div>
@@ -343,6 +347,8 @@ export const PricingPage: React.FC<PricingPageProps> = ({
           billingCycle={billingCycle}
           currentUser={currentUser}
           onPaymentSuccess={async (upgradedPlan) => {
+            setSuccessPlanName(upgradedPlan === 'business' ? 'Business Enterprise' : 'Pro Studio');
+            setPaymentPlan(null);
             if (onUpdatePlan) {
               await onUpdatePlan(upgradedPlan);
             }
