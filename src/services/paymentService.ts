@@ -24,16 +24,17 @@ class PaymentService {
   private readonly STORAGE_KEY = 'qrixo_payments_history_v1';
 
   /**
-   * Generates the standard NPCI UPI payment URI
+   * Generates the standard NPCI UPI payment URI with strict RFC-3986 encoding (no '+' signs)
    */
-  getUpiUri(plan: 'pro' | 'business', amount: number): string {
-    const params = new URLSearchParams();
-    params.append('pa', UPI_CONFIG.vpa);
-    params.append('pn', UPI_CONFIG.payeeName);
-    params.append('am', amount.toFixed(2));
-    params.append('cu', 'INR');
-    params.append('tn', `Qrixo ${plan === 'pro' ? 'Pro Studio' : 'Business'} Plan`);
-    return `upi://pay?${params.toString()}`;
+  getUpiUri(plan: 'pro' | 'business', amount?: number): string {
+    const vpa = encodeURIComponent(UPI_CONFIG.vpa);
+    const name = encodeURIComponent(UPI_CONFIG.payeeName);
+    const note = encodeURIComponent(`Qrixo_${plan === 'pro' ? 'Pro' : 'Business'}`);
+    
+    if (typeof amount === 'number' && amount > 0) {
+      return `upi://pay?pa=${vpa}&pn=${name}&am=${amount.toFixed(2)}&cu=INR&tn=${note}`;
+    }
+    return `upi://pay?pa=${vpa}&pn=${name}&cu=INR&tn=${note}`;
   }
 
   /**
