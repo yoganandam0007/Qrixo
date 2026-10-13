@@ -270,12 +270,8 @@ export const PricingPage: React.FC<PricingPageProps> = ({
                     }`}
                   >
                     <span>
-                      {!currentUser
-                        ? plan.id === 'free'
-                          ? 'Activate Free'
-                          : 'Sign In to Upgrade'
-                        : plan.id === 'free'
-                        ? 'Switch to Free'
+                      {plan.id === 'free'
+                        ? 'Starter Free'
                         : `Upgrade to ${plan.name}`}
                     </span>
                     <ArrowRight className="w-3.5 h-3.5" />
