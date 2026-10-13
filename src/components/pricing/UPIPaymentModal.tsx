@@ -302,11 +302,6 @@ export const UPIPaymentModal: React.FC<UPIPaymentModalProps> = ({
                 <ExternalLink className="w-3.5 h-3.5 text-google-blue" />
                 <span>Any Other UPI App</span>
               </a>
-
-              {/* Helper notice */}
-              <div className="p-2.5 rounded-xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200/60 dark:border-amber-900/40 text-[11px] text-amber-900 dark:text-amber-200 leading-relaxed">
-                <strong>💡 QR Scanner giving an error?</strong> Open your PhonePe, Google Pay, or Paytm &rarr; Select &ldquo;Pay to UPI ID&rdquo; &rarr; Enter <code className="font-mono font-bold bg-amber-100 dark:bg-amber-900/50 px-1 py-0.5 rounded select-all">{UPI_CONFIG.vpa}</code> &rarr; Pay ₹{amount} &rarr; Enter your 12-digit UTR below.
-              </div>
             </div>
 
             {/* Error Message */}
