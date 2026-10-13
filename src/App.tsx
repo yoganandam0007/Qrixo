@@ -343,8 +343,6 @@ export function App() {
                 <span className="font-bold text-google-text dark:text-google-dark-text">Qrixo</span>
                 <span>&bull;</span>
                 <span>Professional QR Suite</span>
-                <span>&bull;</span>
-                <span>Google Workspace-inspired Design</span>
               </div>
               <div className="flex items-center gap-4">
                 <button

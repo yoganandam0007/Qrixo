@@ -54,6 +54,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
                 type="text"
                 value={urlData.url || ''}
                 onChange={(e) => updateField('url', e.target.value)}
+                placeholder="https://example.com"
                 className={`w-full px-3.5 py-2.5 rounded-xl border ${
                   errors.url
                     ? 'border-google-error focus:ring-google-error'
@@ -94,6 +95,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
               rows={5}
               value={textData.text || ''}
               onChange={(e) => updateField('text', e.target.value)}
+              placeholder="Type or paste your message here..."
               className={`w-full px-3.5 py-2.5 rounded-xl border ${
                 errors.text
                   ? 'border-google-error'
@@ -123,6 +125,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
               type="text"
               value={wifiData.ssid || ''}
               onChange={(e) => updateField('ssid', e.target.value)}
+              placeholder="e.g. MyHomeWiFi"
               className="w-full px-3.5 py-2.5 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-sm focus:outline-none focus:border-google-blue"
             />
             {errors.ssid && (
@@ -158,6 +161,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
                   type="text"
                   value={wifiData.password || ''}
                   onChange={(e) => updateField('password', e.target.value)}
+                  placeholder="Network password"
                   className="w-full px-3.5 py-2.5 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-sm focus:outline-none focus:border-google-blue"
                 />
                 {errors.password && (
@@ -197,6 +201,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
               type="email"
               value={emailData.email || ''}
               onChange={(e) => updateField('email', e.target.value)}
+              placeholder="recipient@example.com"
               className="w-full px-3.5 py-2.5 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-sm focus:outline-none focus:border-google-blue"
             />
             {errors.email && (
@@ -215,6 +220,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
               type="text"
               value={emailData.subject || ''}
               onChange={(e) => updateField('subject', e.target.value)}
+              placeholder="e.g. Inquiry regarding services"
               className="w-full px-3.5 py-2.5 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-sm focus:outline-none focus:border-google-blue"
             />
           </div>
@@ -227,6 +233,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
               rows={3}
               value={emailData.body || ''}
               onChange={(e) => updateField('body', e.target.value)}
+              placeholder="Type your email message..."
               className="w-full px-3.5 py-2.5 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-sm focus:outline-none focus:border-google-blue"
             />
           </div>
@@ -246,6 +253,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
               type="tel"
               value={phoneData.phone || ''}
               onChange={(e) => updateField('phone', e.target.value)}
+              placeholder="+1 555-019-2831"
               className="w-full px-3.5 py-2.5 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-sm focus:outline-none focus:border-google-blue"
             />
             {errors.phone ? (
@@ -275,6 +283,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
               type="tel"
               value={smsData.phone || ''}
               onChange={(e) => updateField('phone', e.target.value)}
+              placeholder="+1 555-019-2831"
               className="w-full px-3.5 py-2.5 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-sm focus:outline-none focus:border-google-blue"
             />
             {errors.phone && (
@@ -293,6 +302,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
               rows={3}
               value={smsData.message || ''}
               onChange={(e) => updateField('message', e.target.value)}
+              placeholder="Hi! Let me know when you are free."
               className="w-full px-3.5 py-2.5 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-sm focus:outline-none focus:border-google-blue"
             />
           </div>
@@ -313,6 +323,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
                 type="text"
                 value={vcard.firstName || ''}
                 onChange={(e) => updateField('firstName', e.target.value)}
+                placeholder="Alex"
                 className="w-full px-3 py-2 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-xs focus:outline-none focus:border-google-blue"
               />
             </div>
@@ -324,6 +335,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
                 type="text"
                 value={vcard.lastName || ''}
                 onChange={(e) => updateField('lastName', e.target.value)}
+                placeholder="Morgan"
                 className="w-full px-3 py-2 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-xs focus:outline-none focus:border-google-blue"
               />
             </div>
@@ -338,6 +350,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
                 type="text"
                 value={vcard.organization || ''}
                 onChange={(e) => updateField('organization', e.target.value)}
+                placeholder="Acme Design Co"
                 className="w-full px-3 py-2 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-xs focus:outline-none focus:border-google-blue"
               />
             </div>
@@ -349,6 +362,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
                 type="text"
                 value={vcard.jobTitle || ''}
                 onChange={(e) => updateField('jobTitle', e.target.value)}
+                placeholder="Principal Designer"
                 className="w-full px-3 py-2 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-xs focus:outline-none focus:border-google-blue"
               />
             </div>
@@ -363,6 +377,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
                 type="tel"
                 value={vcard.phone || ''}
                 onChange={(e) => updateField('phone', e.target.value)}
+                placeholder="+1 555-019-2831"
                 className="w-full px-3 py-2 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-xs focus:outline-none focus:border-google-blue"
               />
             </div>
@@ -374,6 +389,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
                 type="email"
                 value={vcard.email || ''}
                 onChange={(e) => updateField('email', e.target.value)}
+                placeholder="alex@acmedesign.co"
                 className="w-full px-3 py-2 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-xs focus:outline-none focus:border-google-blue"
               />
             </div>
@@ -387,6 +403,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
               type="text"
               value={vcard.url || ''}
               onChange={(e) => updateField('url', e.target.value)}
+              placeholder="https://acmedesign.co"
               className="w-full px-3 py-2 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-xs focus:outline-none focus:border-google-blue"
             />
           </div>
@@ -400,6 +417,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
                 type="text"
                 value={vcard.city || ''}
                 onChange={(e) => updateField('city', e.target.value)}
+                placeholder="San Francisco"
                 className="w-full px-2.5 py-1.5 rounded-lg border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-xs focus:outline-none"
               />
             </div>
@@ -411,6 +429,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
                 type="text"
                 value={vcard.state || ''}
                 onChange={(e) => updateField('state', e.target.value)}
+                placeholder="CA"
                 className="w-full px-2.5 py-1.5 rounded-lg border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-xs focus:outline-none"
               />
             </div>
@@ -422,6 +441,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
                 type="text"
                 value={vcard.country || ''}
                 onChange={(e) => updateField('country', e.target.value)}
+                placeholder="USA"
                 className="w-full px-2.5 py-1.5 rounded-lg border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-xs focus:outline-none"
               />
             </div>
@@ -442,6 +462,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
               type="tel"
               value={waData.phone || ''}
               onChange={(e) => updateField('phone', e.target.value)}
+              placeholder="15550192831"
               className="w-full px-3.5 py-2.5 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-sm focus:outline-none focus:border-google-blue"
             />
             {errors.phone ? (
@@ -464,6 +485,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
               rows={3}
               value={waData.message || ''}
               onChange={(e) => updateField('message', e.target.value)}
+              placeholder="Hello! I am contacting you via QR code."
               className="w-full px-3.5 py-2.5 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-sm focus:outline-none focus:border-google-blue"
             />
           </div>
@@ -485,6 +507,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
                 step="any"
                 value={locData.latitude ?? ''}
                 onChange={(e) => updateField('latitude', e.target.value)}
+                placeholder="37.7749"
                 className="w-full px-3.5 py-2.5 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-sm focus:outline-none focus:border-google-blue"
               />
               {errors.latitude && (
@@ -501,6 +524,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
                 step="any"
                 value={locData.longitude ?? ''}
                 onChange={(e) => updateField('longitude', e.target.value)}
+                placeholder="-122.4194"
                 className="w-full px-3.5 py-2.5 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-sm focus:outline-none focus:border-google-blue"
               />
               {errors.longitude && (
@@ -517,6 +541,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
               type="text"
               value={locData.label || ''}
               onChange={(e) => updateField('label', e.target.value)}
+              placeholder="San Francisco Central"
               className="w-full px-3.5 py-2.5 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-sm focus:outline-none focus:border-google-blue"
             />
           </div>
@@ -567,6 +592,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
               type="text"
               value={evt.title || ''}
               onChange={(e) => updateField('title', e.target.value)}
+              placeholder="Launch Party 2026"
               className="w-full px-3.5 py-2 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-sm focus:outline-none focus:border-google-blue"
             />
             {errors.title && (
@@ -614,6 +640,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
               type="text"
               value={evt.location || ''}
               onChange={(e) => updateField('location', e.target.value)}
+              placeholder="Design Hall 4, West Wing"
               className="w-full px-3 py-2 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-xs focus:outline-none focus:border-google-blue"
             />
           </div>
@@ -626,6 +653,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
               rows={2}
               value={evt.description || ''}
               onChange={(e) => updateField('description', e.target.value)}
+              placeholder="Annual gathering of creators..."
               className="w-full px-3 py-2 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-xs focus:outline-none focus:border-google-blue"
             />
           </div>
@@ -645,6 +673,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
               type="text"
               value={appData.url || ''}
               onChange={(e) => updateField('url', e.target.value)}
+              placeholder="https://yourapp.com"
               className="w-full px-3.5 py-2.5 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-sm focus:outline-none focus:border-google-blue"
             />
             {errors.url && (
@@ -664,6 +693,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
                 type="text"
                 value={appData.iosUrl || ''}
                 onChange={(e) => updateField('iosUrl', e.target.value)}
+                placeholder="https://apps.apple.com/app/..."
                 className="w-full px-3 py-2 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-xs focus:outline-none focus:border-google-blue"
               />
             </div>
@@ -675,6 +705,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
                 type="text"
                 value={appData.androidUrl || ''}
                 onChange={(e) => updateField('androidUrl', e.target.value)}
+                placeholder="https://play.google.com/store/apps/..."
                 className="w-full px-3 py-2 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-xs focus:outline-none focus:border-google-blue"
               />
             </div>
@@ -696,6 +727,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
                 type="text"
                 value={upiData.pa || ''}
                 onChange={(e) => updateField('pa', e.target.value)}
+                placeholder="username@okhdfcbank"
                 className="w-full px-3.5 py-2.5 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-sm focus:outline-none focus:border-google-blue"
               />
               {errors.pa ? (
@@ -715,6 +747,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
                 type="text"
                 value={upiData.pn || ''}
                 onChange={(e) => updateField('pn', e.target.value)}
+                placeholder="Merchant / Shop Name"
                 className="w-full px-3.5 py-2.5 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-sm focus:outline-none focus:border-google-blue"
               />
               {errors.pn && (
@@ -737,6 +770,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
                   step="0.01"
                   value={upiData.am || ''}
                   onChange={(e) => updateField('am', e.target.value)}
+                  placeholder="250.00"
                   className="w-full pl-8 pr-3.5 py-2.5 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-sm focus:outline-none focus:border-google-blue"
                 />
               </div>
@@ -753,6 +787,7 @@ export const QRTypeForms: React.FC<QRTypeFormsProps> = ({
                 type="text"
                 value={upiData.tn || ''}
                 onChange={(e) => updateField('tn', e.target.value)}
+                placeholder="Bill #1049"
                 className="w-full px-3.5 py-2.5 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-sm focus:outline-none focus:border-google-blue"
               />
             </div>

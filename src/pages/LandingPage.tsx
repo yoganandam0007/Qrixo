@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import {
   Globe,
-  Sparkles,
   Zap,
   Shield,
   ArrowRight,
@@ -52,10 +51,6 @@ export const LandingPage: React.FC<LandingPageProps> = ({
       {/* 1. Hero Section */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-100 text-google-blue dark:bg-blue-950/40 dark:text-google-blue-dark text-xs font-semibold mb-4">
-            <Sparkles className="w-3.5 h-3.5" />
-            <span>Google Workspace-Inspired Customization Studio</span>
-          </div>
 
           <h1 className="text-3xl sm:text-5xl font-extrabold text-google-text dark:text-google-dark-text tracking-tight leading-tight">
             Create QR codes that look as good as they work.
@@ -113,7 +108,8 @@ export const LandingPage: React.FC<LandingPageProps> = ({
                     type="text"
                     value={demoUrl}
                     onChange={(e) => setDemoUrl(e.target.value)}
-                    className="w-full pl-9 pr-3.5 py-2 rounded-xl border border-google-border text-xs focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text"
+                    placeholder="https://yourwebsite.com"
+                    className="w-full pl-9 pr-3.5 py-2 rounded-xl border border-google-border dark:border-google-dark-border text-xs focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text"
                   />
                 </div>
               </div>

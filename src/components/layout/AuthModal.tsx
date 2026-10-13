@@ -213,7 +213,8 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                     required
                     value={name}
                     onChange={(e) => setName(e.target.value)}
-                    className="w-full pl-9 pr-3.5 py-2 rounded-xl border border-google-border text-xs focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface"
+                    placeholder="Jane Doe"
+                    className="w-full pl-9 pr-3.5 py-2 rounded-xl border border-google-border dark:border-google-dark-border text-xs focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text"
                   />
                 </div>
               </div>
@@ -230,7 +231,8 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                   required
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  className="w-full pl-9 pr-3.5 py-2 rounded-xl border border-google-border text-xs focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface"
+                  placeholder="name@company.com"
+                  className="w-full pl-9 pr-3.5 py-2 rounded-xl border border-google-border dark:border-google-dark-border text-xs focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text"
                 />
               </div>
             </div>
@@ -246,7 +248,8 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                   required
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  className="w-full pl-9 pr-3.5 py-2 rounded-xl border border-google-border text-xs focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface"
+                  placeholder="••••••••"
+                  className="w-full pl-9 pr-3.5 py-2 rounded-xl border border-google-border dark:border-google-dark-border text-xs focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text"
                 />
               </div>
             </div>

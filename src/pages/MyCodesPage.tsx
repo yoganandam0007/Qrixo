@@ -649,7 +649,7 @@ export const MyCodesPage: React.FC<MyCodesPageProps> = ({
       {itemToDelete && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-xs">
           <div className="bg-white dark:bg-google-dark-surface rounded-2xl border border-google-border dark:border-google-dark-border p-6 max-w-sm w-full shadow-xl">
-            <div className="w-10 h-10 rounded-full bg-red-100 text-google-error flex items-center justify-center mb-3">
+            <div className="w-10 h-10 rounded-full bg-red-100 dark:bg-red-950/50 text-google-error flex items-center justify-center mb-3">
               <AlertTriangle className="w-5 h-5" />
             </div>
             <h3 className="font-bold text-base text-google-text dark:text-google-dark-text">
@@ -662,14 +662,14 @@ export const MyCodesPage: React.FC<MyCodesPageProps> = ({
               <button
                 type="button"
                 onClick={() => setItemToDelete(null)}
-                className="px-4 py-2 rounded-xl border border-google-border text-xs font-medium text-google-text hover:bg-google-hover"
+                className="px-4 py-2 rounded-xl border border-google-border dark:border-google-dark-border text-xs font-medium text-google-text dark:text-google-dark-text hover:bg-google-hover dark:hover:bg-google-dark-hover transition-colors"
               >
                 Cancel
               </button>
               <button
                 type="button"
                 onClick={handleDelete}
-                className="px-4 py-2 rounded-xl bg-google-error hover:bg-red-700 text-white text-xs font-medium"
+                className="px-4 py-2 rounded-xl bg-google-error hover:bg-red-700 text-white text-xs font-medium shadow-sm transition-colors"
               >
                 Delete
               </button>
@@ -689,21 +689,22 @@ export const MyCodesPage: React.FC<MyCodesPageProps> = ({
               type="text"
               value={renameTitle}
               onChange={(e) => setRenameTitle(e.target.value)}
-              className="w-full px-3.5 py-2 rounded-xl border border-google-border text-xs focus:outline-none focus:border-google-blue"
+              placeholder="Enter new name"
+              className="w-full px-3.5 py-2 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-xs focus:outline-none focus:border-google-blue"
               autoFocus
             />
             <div className="flex items-center justify-end gap-2 mt-4">
               <button
                 type="button"
                 onClick={() => setItemToRename(null)}
-                className="px-4 py-2 rounded-xl border border-google-border text-xs font-medium text-google-text hover:bg-google-hover"
+                className="px-4 py-2 rounded-xl border border-google-border dark:border-google-dark-border text-xs font-medium text-google-text dark:text-google-dark-text hover:bg-google-hover dark:hover:bg-google-dark-hover transition-colors"
               >
                 Cancel
               </button>
               <button
                 type="button"
                 onClick={handleRenameSubmit}
-                className="px-4 py-2 rounded-xl bg-google-blue hover:bg-google-blue-hover text-white text-xs font-medium"
+                className="px-4 py-2 rounded-xl bg-google-blue hover:bg-google-blue-hover text-white text-xs font-medium shadow-sm transition-colors"
               >
                 Save
               </button>
@@ -723,21 +724,22 @@ export const MyCodesPage: React.FC<MyCodesPageProps> = ({
               type="text"
               value={newFolderName}
               onChange={(e) => setNewFolderName(e.target.value)}
-              className="w-full px-3.5 py-2 rounded-xl border border-google-border text-xs focus:outline-none focus:border-google-blue"
+              placeholder="Folder name (e.g. Marketing)"
+              className="w-full px-3.5 py-2 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-xs focus:outline-none focus:border-google-blue"
               autoFocus
             />
             <div className="flex items-center justify-end gap-2 mt-4">
               <button
                 type="button"
                 onClick={() => setIsNewFolderOpen(false)}
-                className="px-4 py-2 rounded-xl border border-google-border text-xs font-medium text-google-text hover:bg-google-hover"
+                className="px-4 py-2 rounded-xl border border-google-border dark:border-google-dark-border text-xs font-medium text-google-text dark:text-google-dark-text hover:bg-google-hover dark:hover:bg-google-dark-hover transition-colors"
               >
                 Cancel
               </button>
               <button
                 type="button"
                 onClick={handleCreateFolder}
-                className="px-4 py-2 rounded-xl bg-google-blue hover:bg-google-blue-hover text-white text-xs font-medium"
+                className="px-4 py-2 rounded-xl bg-google-blue hover:bg-google-blue-hover text-white text-xs font-medium shadow-sm transition-colors"
               >
                 Create
               </button>

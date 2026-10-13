@@ -328,6 +328,7 @@ export const UPIPaymentModal: React.FC<UPIPaymentModalProps> = ({
                   required
                   value={utrNumber}
                   onChange={(e) => setUtrNumber(e.target.value.replace(/\s+/g, ''))}
+                  placeholder="e.g. 429182749102"
                   className="w-full px-3.5 py-2.5 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-elevated text-google-text dark:text-google-dark-text text-sm font-mono focus:outline-none focus:ring-2 focus:ring-google-blue/20 focus:border-google-blue transition-all"
                 />
                 <p className="text-[10px] text-google-secondary mt-1">

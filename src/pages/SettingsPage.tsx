@@ -361,7 +361,7 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({
               <button
                 type="button"
                 onClick={() => setIsConfirmClearOpen(false)}
-                className="px-4 py-2 rounded-xl border border-google-border text-xs font-medium hover:bg-google-hover"
+                className="px-4 py-2 rounded-xl border border-google-border dark:border-google-dark-border text-xs font-medium text-google-text dark:text-google-dark-text hover:bg-google-hover dark:hover:bg-google-dark-hover transition-colors"
               >
                 Cancel
               </button>

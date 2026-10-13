@@ -124,6 +124,7 @@ export const SizeControls: React.FC<SizeControlsProps> = ({
             <div>
               <input
                 type="text"
+                placeholder="Title (e.g. Scan for Menu)"
                 value={printLabels?.title || ''}
                 onChange={(e) =>
                   onUpdateLabels({
@@ -131,12 +132,13 @@ export const SizeControls: React.FC<SizeControlsProps> = ({
                     title: e.target.value,
                   })
                 }
-                className="w-full px-3 py-2 rounded-xl border border-google-border dark:border-google-dark-border text-xs focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface"
+                className="w-full px-3 py-2 rounded-xl border border-google-border dark:border-google-dark-border text-xs focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text"
               />
             </div>
             <div>
               <input
                 type="text"
+                placeholder="Caption (e.g. Point your camera)"
                 value={printLabels?.caption || ''}
                 onChange={(e) =>
                   onUpdateLabels({
@@ -144,7 +146,7 @@ export const SizeControls: React.FC<SizeControlsProps> = ({
                     caption: e.target.value,
                   })
                 }
-                className="w-full px-3 py-2 rounded-xl border border-google-border dark:border-google-dark-border text-xs focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface"
+                className="w-full px-3 py-2 rounded-xl border border-google-border dark:border-google-dark-border text-xs focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text"
               />
             </div>
           </div>

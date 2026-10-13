@@ -398,7 +398,8 @@ export const DynamicPage: React.FC<DynamicPageProps> = ({
                   required
                   value={newTitle}
                   onChange={(e) => setNewTitle(e.target.value)}
-                  className="w-full px-3.5 py-2 rounded-xl border border-google-border text-sm focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface"
+                  placeholder="e.g. Summer Promo Flyers 2026"
+                  className="w-full px-3.5 py-2 rounded-xl border border-google-border dark:border-google-dark-border text-sm focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text"
                 />
               </div>
 
@@ -411,7 +412,8 @@ export const DynamicPage: React.FC<DynamicPageProps> = ({
                   required
                   value={newDestination}
                   onChange={(e) => setNewDestination(e.target.value)}
-                  className="w-full px-3.5 py-2 rounded-xl border border-google-border text-sm focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface"
+                  placeholder="https://myshop.com/promo"
+                  className="w-full px-3.5 py-2 rounded-xl border border-google-border dark:border-google-dark-border text-sm focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text"
                 />
                 <p className="text-[11px] text-google-secondary mt-1">
                   You can change this URL at any point later without re-downloading or reprinting the QR code.
@@ -429,7 +431,7 @@ export const DynamicPage: React.FC<DynamicPageProps> = ({
                 <button
                   type="button"
                   onClick={() => setIsCreateOpen(false)}
-                  className="px-4 py-2 rounded-xl border border-google-border text-xs font-medium hover:bg-google-hover"
+                  className="px-4 py-2 rounded-xl border border-google-border dark:border-google-dark-border text-xs font-medium text-google-text dark:text-google-dark-text hover:bg-google-hover dark:hover:bg-google-dark-hover transition-colors"
                 >
                   Cancel
                 </button>
@@ -448,11 +450,11 @@ export const DynamicPage: React.FC<DynamicPageProps> = ({
       {/* Edit Destination Modal */}
       {editingLink && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-xs">
-          <div className="bg-white dark:bg-google-dark-surface rounded-2xl border border-google-border p-6 max-w-md w-full shadow-xl">
+          <div className="bg-white dark:bg-google-dark-surface rounded-2xl border border-google-border dark:border-google-dark-border p-6 max-w-md w-full shadow-xl">
             <h3 className="font-bold text-base text-google-text dark:text-google-dark-text mb-2">
               Update Destination URL
             </h3>
-            <p className="text-xs text-google-secondary mb-4">
+            <p className="text-xs text-google-secondary dark:text-google-dark-secondary mb-4">
               Updating &ldquo;{editingLink.title}&rdquo;. Any physical QR codes already printed will immediately redirect to the new destination.
             </p>
             <form onSubmit={handleUpdateDestination} className="space-y-4">
@@ -465,16 +467,17 @@ export const DynamicPage: React.FC<DynamicPageProps> = ({
                   required
                   value={editDestinationUrl}
                   onChange={(e) => setEditDestinationUrl(e.target.value)}
-                  className="w-full px-3.5 py-2 rounded-xl border border-google-border text-sm focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface"
+                  placeholder="https://example.com/new-link"
+                  className="w-full px-3.5 py-2 rounded-xl border border-google-border dark:border-google-dark-border text-sm focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text"
                   autoFocus
                 />
               </div>
 
-              <div className="flex items-center justify-end gap-2 pt-3 border-t border-google-border">
+              <div className="flex items-center justify-end gap-2 pt-3 border-t border-google-border dark:border-google-dark-border">
                 <button
                   type="button"
                   onClick={() => setEditingLink(null)}
-                  className="px-4 py-2 rounded-xl border border-google-border text-xs font-medium hover:bg-google-hover"
+                  className="px-4 py-2 rounded-xl border border-google-border dark:border-google-dark-border text-xs font-medium text-google-text dark:text-google-dark-text hover:bg-google-hover dark:hover:bg-google-dark-hover transition-colors"
                 >
                   Cancel
                 </button>
@@ -515,6 +518,7 @@ export const DynamicPage: React.FC<DynamicPageProps> = ({
                   required
                   value={baseUrlInput}
                   onChange={(e) => setBaseUrlInput(e.target.value)}
+                  placeholder="e.g. http://192.168.1.15:5173"
                   className="w-full px-3.5 py-2 rounded-xl border border-google-border dark:border-google-dark-border text-sm font-mono focus:outline-none focus:border-google-blue bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text"
                   autoFocus
                 />
@@ -524,7 +528,7 @@ export const DynamicPage: React.FC<DynamicPageProps> = ({
                 <button
                   type="button"
                   onClick={handleResetBaseUrl}
-                  className="px-3 py-1.5 rounded-xl text-xs font-medium text-google-secondary hover:text-google-text transition-colors"
+                  className="px-3 py-1.5 rounded-xl text-xs font-medium text-google-secondary hover:text-google-text dark:hover:text-google-dark-text transition-colors"
                 >
                   Reset to Default
                 </button>
@@ -532,7 +536,7 @@ export const DynamicPage: React.FC<DynamicPageProps> = ({
                   <button
                     type="button"
                     onClick={() => setIsBaseUrlOpen(false)}
-                    className="px-4 py-2 rounded-xl border border-google-border text-xs font-medium hover:bg-google-hover text-google-secondary"
+                    className="px-4 py-2 rounded-xl border border-google-border dark:border-google-dark-border text-xs font-medium text-google-text dark:text-google-dark-text hover:bg-google-hover dark:hover:bg-google-dark-hover transition-colors"
                   >
                     Cancel
                   </button>
