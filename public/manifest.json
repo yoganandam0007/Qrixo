@@ -1,7 +1,7 @@
 {
   "name": "Qrixo — QR Code Generator & Studio",
   "short_name": "Qrixo",
-  "description": "Professional QR Code Generator and Customization Studio inspired by Google Workspace. Create, customize, and save high-reliability QR codes.",
+  "description": "Professional QR Code Generator and Customization Studio. Create, customize, and save high-reliability QR codes.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FFFFFF",
