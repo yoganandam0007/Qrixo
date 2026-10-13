@@ -690,7 +690,7 @@ export const MyCodesPage: React.FC<MyCodesPageProps> = ({
               value={renameTitle}
               onChange={(e) => setRenameTitle(e.target.value)}
               placeholder="Enter new name"
-              className="w-full px-3.5 py-2 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-xs focus:outline-none focus:border-google-blue"
+              className="w-full px-3.5 py-2.5 rounded-xl border border-google-border dark:border-google-dark-border bg-gray-50 dark:bg-google-dark-elevated text-google-text dark:text-google-dark-text placeholder:text-google-secondary/60 text-xs focus:outline-none focus:bg-white dark:focus:bg-google-dark-surface focus:ring-2 focus:ring-google-blue/20 focus:border-google-blue transition-all"
               autoFocus
             />
             <div className="flex items-center justify-end gap-2 mt-4">
@@ -725,7 +725,7 @@ export const MyCodesPage: React.FC<MyCodesPageProps> = ({
               value={newFolderName}
               onChange={(e) => setNewFolderName(e.target.value)}
               placeholder="Folder name (e.g. Marketing)"
-              className="w-full px-3.5 py-2 rounded-xl border border-google-border dark:border-google-dark-border bg-white dark:bg-google-dark-surface text-google-text dark:text-google-dark-text text-xs focus:outline-none focus:border-google-blue"
+              className="w-full px-3.5 py-2.5 rounded-xl border border-google-border dark:border-google-dark-border bg-gray-50 dark:bg-google-dark-elevated text-google-text dark:text-google-dark-text placeholder:text-google-secondary/60 text-xs focus:outline-none focus:bg-white dark:focus:bg-google-dark-surface focus:ring-2 focus:ring-google-blue/20 focus:border-google-blue transition-all"
               autoFocus
             />
             <div className="flex items-center justify-end gap-2 mt-4">
